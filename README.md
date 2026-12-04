@@ -19,11 +19,11 @@ Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de constr
 
 ### 🛠️ Stack
 
-**Backend:** Python · Django · Django REST Framework · FastAPI · Celery · SQLAlchemy
-**Dados:** PostgreSQL · Redis
-**Frontend:** TypeScript · React · Vue
-**DevOps e qualidade:** Docker · GitHub Actions · pytest · Playwright
-**IA:** integração com LLMs (Groq) · Machine Learning (TensorFlow, pandas)
+- **Backend:** Python · Django · Django REST Framework · FastAPI · Celery · SQLAlchemy
+- **Dados:** PostgreSQL · Redis
+- **Frontend:** TypeScript · React · Vue
+- **DevOps e qualidade:** Docker · GitHub Actions · pytest · Playwright
+- **IA:** integração com LLMs (Groq) · Machine Learning (TensorFlow, pandas)
 
 <div align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" />
