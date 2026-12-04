@@ -52,6 +52,7 @@ Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de constr
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**Atendimento Inteligente**](https://github.com/plmdsmatheus/Intelligent_customer_service) | Triagem de atendimento com IA: classifica mensagens por departamento e prioridade, com fallback para triagem manual se a IA falhar | Django · DRF · PostgreSQL · Redis · React · Groq |
+| [**Plataforma de Eventos e Ingressos**](https://github.com/plmdsmatheus/Desafio_Elite_Dev) · [demo](https://desafio-elite-dev-nine.vercel.app/) | Venda de ingressos com QR code assinado, validação na portaria por câmera e disponibilidade de assentos em tempo real (SSE), com deploy na Vercel e no Render | Django · DRF · PostgreSQL · React · TypeScript · Docker |
 | [**Movie Theater API**](https://github.com/plmdsmatheus/movie-theater-API) | API de venda de ingressos com reserva de assento por lock no Redis, e-mails assíncronos e CI | Django · DRF · Celery · Redis · GitHub Actions |
 | [**CEP API**](https://github.com/plmdsmatheus/CEP-API) | Consulta de CEP no ViaCEP com histórico, em arquitetura de camadas (router, service, client e repository) | FastAPI · SQLAlchemy · Alembic · Vue 3 |
 | [**SEMJIDH Viagens**](https://github.com/plmdsmatheus/Web-Semjidh-Viagens) | Sistema de solicitação e controle de viagens usado por uma secretaria de Estado do RN | Django |
