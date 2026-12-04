@@ -5,7 +5,7 @@ Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de constr
 
 - 🔭 Hoje estou focado em backend com Python, filas e cache, e integração com LLMs
 - 🏛️ Já desenvolvi sistemas para a **SEMJIDH** (Secretaria de Estado das Mulheres, da Juventude, da Igualdade Racial e dos Direitos Humanos do RN)
-- 🤝 Aberto a oportunidades como desenvolvedor backend e Engenheiro de IA.
+- 🤝 Aberto a oportunidades como desenvolvedor backend e Engenheiro de IA
 - 😄 Sou um cara engraçado, eu juro
 
 <div align="center">
