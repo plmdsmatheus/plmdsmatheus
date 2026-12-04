@@ -8,7 +8,7 @@ Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de constr
 - 🤝 Aberto a oportunidades como desenvolvedor backend e Engenheiro de IA.
 - 😄 Sou um cara engraçado, eu juro
 
-<div align="left">
+<div align="center">
 <a href="https://www.linkedin.com/in/medeiros-duarte/" target="_blank">
 <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="LinkedIn" />
 </a>
@@ -25,7 +25,7 @@ Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de constr
 - **DevOps e qualidade:** Docker · GitHub Actions · pytest · Playwright
 - **IA:** integração com LLMs (Groq) · Machine Learning (TensorFlow, pandas)
 
-<div align="left">
+<div align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" />
 <img width="10" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="32" alt="Django" />
