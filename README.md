@@ -1,7 +1,7 @@
 <h2 align="left">Olá! 👋 Eu sou o Matheus Duarte</h2>
 
-Sou **desenvolvedor backend** em Natal-RN, formado em Análise e Desenvolvimento de Sistemas pelo **IFRN** (2022–2025).
-Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de construir APIs bem testadas, com decisões técnicas documentadas e, quando faz sentido, com **IA integrada ao produto**.
+Sou **desenvolvedor Python** em Natal-RN, formado em Análise e Desenvolvimento de Sistemas pelo **IFRN** (2022–2025).
+Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de construir APIs bem testadas e automações de processo, com decisões técnicas documentadas e, quando faz sentido, com **IA integrada ao produto**.
 
 - 🔭 Hoje estou focado em backend com Python, filas e cache, integração com LLMs e Automações com Python/LLMs.
 - 🏛️ Já desenvolvi sistemas para a **SEMJIDH** (Secretaria de Estado das Mulheres, da Juventude, da Igualdade Racial e dos Direitos Humanos do RN)
