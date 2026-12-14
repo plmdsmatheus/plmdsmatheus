@@ -3,9 +3,9 @@
 Sou **desenvolvedor backend** em Natal-RN, formado em Análise e Desenvolvimento de Sistemas pelo **IFRN** (2022–2025).
 Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de construir APIs bem testadas, com decisões técnicas documentadas e, quando faz sentido, com **IA integrada ao produto**.
 
-- 🔭 Hoje estou focado em backend com Python, filas e cache, e integração com LLMs
+- 🔭 Hoje estou focado em backend com Python, filas e cache, integração com LLMs e Automações com Python/LLMs.
 - 🏛️ Já desenvolvi sistemas para a **SEMJIDH** (Secretaria de Estado das Mulheres, da Juventude, da Igualdade Racial e dos Direitos Humanos do RN)
-- 🤝 Aberto a oportunidades como desenvolvedor backend e engenheiro de IA
+- 🤝 Aberto a oportunidades como desenvolvedor Python e engenheiro de IA
 - 😄 Sou um cara engraçado, eu juro
 
 <div align="center">
@@ -20,9 +20,10 @@ Trabalho principalmente com **Python (Django, DRF e FastAPI)** e gosto de constr
 ### 🛠️ Stack
 
 - **Backend:** Python · Django · Django REST Framework · FastAPI · Celery · SQLAlchemy
-- **Dados:** PostgreSQL · Redis
+- **Dados:** PostgreSQL · Redis · Pandas
+- **Automações:** Selenium · Playwright
 - **Frontend:** TypeScript · React · Vue
-- **DevOps e qualidade:** Docker · GitHub Actions · pytest · Playwright
+- **DevOps e qualidade:** Docker · GitHub Actions · pytest
 - **IA:** integração com LLMs (Groq e Claude) · Machine Learning (TensorFlow, pandas)
 
 <div align="center">
